@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:15:08.675232693Z",
+  "updatedAt": "2026-12-27T23:50:12.668322362Z",
   "nodes": [
     {
       "key": "1/102.222.187.36/32110",
@@ -9,10 +9,91 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:03.295774888Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:03.295774888Z",
+      "lastAttempt": "2026-12-27T23:35:54.661439779Z",
+      "failCount": 3,
+      "failStreak": 3,
+      "lastError": "dial: dial tcp 102.222.187.36:32110: i/o timeout",
+      "stat2h": {
+        "weight": 0.34907206534143737,
+        "count": 2.6254468766944323,
+        "reliability": 0
+      },
+      "stat8h": {
+        "weight": 0.10177895246552814,
+        "count": 2.897824469004365,
+        "reliability": 0
+      },
+      "stat1d": {
+        "weight": 0.03514716821521862,
+        "count": 2.965257305455062,
+        "reliability": 0
+      },
+      "stat1w": {
+        "weight": 0.005098344128010269,
+        "count": 2.994993988145361,
+        "reliability": 0
+      },
+      "stat1m": {
+        "weight": 0.0011919455744181984,
+        "count": 2.998830646355014,
+        "reliability": 0
+      }
+    },
+    {
+      "key": "1/110.78.164.25/32110",
+      "network": 1,
+      "ip": "110.78.164.25",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-10-13T07:35:51.810937788Z",
+      "lastSuccess": "2026-12-27T23:36:21.771854532Z",
+      "lastAttempt": "2026-12-27T23:36:14.66432886Z",
+      "successCount": 6140,
+      "failCount": 74,
+      "capabilities": [
+        "parallax/66",
+        "parallax-disc/1",
+        "parallax-snap/1"
+      ],
+      "stat2h": {
+        "weight": 0.9999999999999998,
+        "count": 7.396699230068537,
+        "reliability": 0.9999999999999991
+      },
+      "stat8h": {
+        "weight": 0.9999999999999988,
+        "count": 27.9194849177148,
+        "reliability": 0.9999879410873301
+      },
+      "stat1d": {
+        "weight": 0.9999999999999961,
+        "count": 82.6668125980661,
+        "reliability": 0.9985528477857452
+      },
+      "stat1w": {
+        "weight": 0.9999798279996313,
+        "count": 575.3538645739917,
+        "reliability": 0.9946783307490829
+      },
+      "stat1m": {
+        "weight": 0.9197506680493487,
+        "count": 2266.0669007459123,
+        "reliability": 0.9135112791077139
+      }
+    },
+    {
+      "key": "1/149.202.91.156/32110",
+      "network": 1,
+      "ip": "149.202.91.156",
+      "tcpPort": 32110,
+      "keyType": 1,
+      "nodeId": "ed6c8fffcf3963781c4af816e26804b46f2c6e2c39998521c0c14f9ea9ae94feab2495693f0f5ca74f6a21bb07b6d301f3937969ca0571b866a1923612bf4edd",
+      "firstSeen": "2026-12-27T23:36:18.431398274Z",
+      "lastSuccess": "0001-01-01T00:00:00Z",
+      "lastAttempt": "2026-12-27T23:36:18.431398274Z",
       "failCount": 1,
       "failStreak": 1,
-      "lastError": "dial: dial tcp 102.222.187.36:32110: i/o timeout",
+      "lastError": "dial: dial tcp 149.202.91.156:32110: i/o timeout",
       "stat2h": {
         "weight": 0.1296752741666094,
         "count": 1,
@@ -40,122 +121,40 @@
       }
     },
     {
-      "key": "1/110.78.164.25/32110",
-      "network": 1,
-      "ip": "110.78.164.25",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-10-13T07:35:51.810937788Z",
-      "lastSuccess": "2026-12-27T23:01:00.36522876Z",
-      "lastAttempt": "2026-12-27T23:00:58.966279043Z",
-      "successCount": 6138,
-      "failCount": 74,
-      "capabilities": [
-        "parallax/66",
-        "parallax-disc/1",
-        "parallax-snap/1"
-      ],
-      "stat2h": {
-        "weight": 0.9999999999999998,
-        "count": 7.40789942920213,
-        "reliability": 0.9999999999999989
-      },
-      "stat8h": {
-        "weight": 0.9999999999999988,
-        "count": 27.9306167462796,
-        "reliability": 0.9999870218682878
-      },
-      "stat1d": {
-        "weight": 0.9999999999999961,
-        "count": 82.6778521145818,
-        "reliability": 0.9985169735758235
-      },
-      "stat1w": {
-        "weight": 0.9999797573108146,
-        "count": 575.3646657174054,
-        "reliability": 0.9946596820035282
-      },
-      "stat1m": {
-        "weight": 0.919685138471387,
-        "count": 2265.916052009168,
-        "reliability": 0.9134406546023035
-      }
-    },
-    {
-      "key": "1/149.202.91.156/32110",
-      "network": 1,
-      "ip": "149.202.91.156",
-      "tcpPort": 32110,
-      "keyType": 1,
-      "nodeId": "ed6c8fffcf3963781c4af816e26804b46f2c6e2c39998521c0c14f9ea9ae94feab2495693f0f5ca74f6a21bb07b6d301f3937969ca0571b866a1923612bf4edd",
-      "firstSeen": "2026-12-27T22:26:11.785808562Z",
-      "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661571745Z",
-      "failCount": 3,
-      "failStreak": 3,
-      "lastError": "dial: dial tcp 149.202.91.156:32110: i/o timeout",
-      "stat2h": {
-        "weight": 0.3479419151127893,
-        "count": 2.6290070770995255,
-        "reliability": 0
-      },
-      "stat8h": {
-        "weight": 0.10138933004761613,
-        "count": 2.8988508758439635,
-        "reliability": 0
-      },
-      "stat1d": {
-        "weight": 0.03500767992639319,
-        "count": 2.9656106161361264,
-        "reliability": 0
-      },
-      "stat1w": {
-        "weight": 0.005077797910668346,
-        "count": 2.9950451638298934,
-        "reliability": 0
-      },
-      "stat1m": {
-        "weight": 0.001187132671436346,
-        "count": 2.9988426084908024,
-        "reliability": 0
-      }
-    },
-    {
       "key": "1/15.235.225.214/32110",
       "network": 1,
       "ip": "15.235.225.214",
       "tcpPort": 32110,
-      "keyType": 1,
-      "nodeId": "6b6590e3fe3a80c9d6c3314741407b1e34ef8889e3432c2f7eebef5c98245db3630d9a2db7331889fff505e0ac1163187acad4ecae64f95ab1d0365c1075370c",
-      "firstSeen": "2026-12-27T22:26:09.954783849Z",
+      "keyType": 0,
+      "firstSeen": "2026-12-27T23:36:24.665897972Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:53.751811894Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:24.665897972Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 15.235.225.214:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.34838745040826574,
-        "count": 2.625677909573335,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10154286905158547,
-        "count": 2.8979156623221347,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03506264343987774,
-        "count": 2.9652906099955176,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0050858935716603625,
-        "count": 2.9949989314723164,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011890290518439056,
-        "count": 2.9988318054080216,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -165,35 +164,35 @@
       "ip": "153.3.130.160",
       "tcpPort": 32110,
       "keyType": 0,
-      "firstSeen": "2026-12-27T22:26:06.437571694Z",
+      "firstSeen": "2026-12-27T23:36:15.57104348Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661210784Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:15.57104348Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 153.3.130.160:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.34842605830544887,
-        "count": 2.627229709649466,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10155617769308357,
-        "count": 2.898341910161006,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03506740792939851,
-        "count": 2.965435687370185,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.005086595359314282,
-        "count": 2.9950198427601786,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011891934437162556,
-        "count": 2.9988366902789494,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -204,35 +203,35 @@
       "tcpPort": 32110,
       "keyType": 1,
       "nodeId": "742ced9bd1848b19f1e7c6c753a3f78d9ed3429a870b0a4ba2817d8b5b867aed7c421206aabda4ea4430c4b63262bc173e4a079e69ab29f4509d0b92987baab9",
-      "firstSeen": "2026-12-27T22:26:12.627297609Z",
+      "firstSeen": "2026-12-27T23:36:16.748907975Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:51.648948101Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:16.748907975Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 164.132.169.5:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.3479551270659797,
-        "count": 2.6264307973092906,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10139388197810853,
-        "count": 2.8981405687747337,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03500930932517162,
-        "count": 2.9653686371569687,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0050780379016521614,
-        "count": 2.995010271383892,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.001187188888318749,
-        "count": 2.9988344572080177,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -243,9 +242,9 @@
       "tcpPort": 32110,
       "keyType": 0,
       "firstSeen": "2026-06-04T00:38:02.867201997Z",
-      "lastSuccess": "2026-12-27T23:00:53.295234626Z",
-      "lastAttempt": "2026-12-27T23:00:51.654532526Z",
-      "successCount": 15257,
+      "lastSuccess": "2026-12-27T23:36:15.570860993Z",
+      "lastAttempt": "2026-12-27T23:36:14.664358242Z",
+      "successCount": 15259,
       "failCount": 2158,
       "capabilities": [
         "parallax/66",
@@ -254,28 +253,28 @@
       ],
       "stat2h": {
         "weight": 0.9999999999999998,
-        "count": 7.413428665882999,
+        "count": 7.395211829677997,
         "reliability": 0.9999999999999998
       },
       "stat8h": {
         "weight": 0.9999999999999989,
-        "count": 27.936873409625637,
+        "count": 27.91870898333899,
         "reliability": 0.9999999999999988
       },
       "stat1d": {
         "weight": 0.9999999999999962,
-        "count": 82.68434205063728,
+        "count": 82.66631776570877,
         "reliability": 0.9999999999999962
       },
       "stat1w": {
-        "weight": 0.9999999959932673,
-        "count": 575.3833071549928,
-        "reliability": 0.9999995551413057
+        "weight": 0.9999999960073073,
+        "count": 575.3655091070293,
+        "reliability": 0.9999995567001412
       },
       "stat1m": {
-        "weight": 0.9890187677926392,
-        "count": 2436.7897425741576,
-        "reliability": 0.9887875524366102
+        "weight": 0.9890277584249586,
+        "count": 2436.7943056899007,
+        "reliability": 0.9887967323712058
       }
     },
     {
@@ -285,9 +284,9 @@
       "tcpPort": 31303,
       "keyType": 0,
       "firstSeen": "2026-11-26T10:07:36.562395292Z",
-      "lastSuccess": "2026-12-27T23:00:51.451359019Z",
-      "lastAttempt": "2026-12-27T23:00:50.661609882Z",
-      "successCount": 2586,
+      "lastSuccess": "2026-12-27T23:36:07.414142493Z",
+      "lastAttempt": "2026-12-27T23:36:04.663452969Z",
+      "successCount": 2588,
       "failCount": 4,
       "capabilities": [
         "parallax/66",
@@ -296,28 +295,28 @@
       ],
       "stat2h": {
         "weight": 0.9999999999999998,
-        "count": 7.4180639577192435,
+        "count": 7.4099056080803924,
         "reliability": 0.9999999999999997
       },
       "stat8h": {
         "weight": 0.9999999999999987,
-        "count": 27.93988440139466,
+        "count": 27.93081878370661,
         "reliability": 0.9999999999999987
       },
       "stat1d": {
-        "weight": 0.99999999999998,
-        "count": 82.68674807728861,
-        "reliability": 0.9999999999982553
+        "weight": 0.9999999999999805,
+        "count": 82.67748407737396,
+        "reliability": 0.9999999999982975
       },
       "stat1w": {
-        "weight": 0.9889677743864675,
-        "count": 569.0370231138455,
-        "reliability": 0.988805036033019
+        "weight": 0.9890062688192155,
+        "count": 569.0499674952025,
+        "reliability": 0.9888440983040999
       },
       "stat1m": {
-        "weight": 0.6506280251426191,
-        "count": 1602.9225757985937,
-        "reliability": 0.6499645035963811
+        "weight": 0.650912852262728,
+        "count": 1603.6154283433534,
+        "reliability": 0.6502498716555027
       }
     },
     {
@@ -327,35 +326,35 @@
       "tcpPort": 32110,
       "keyType": 1,
       "nodeId": "b59fff0503aee12b20a015784914897f9f2fbb3ee2a456fc87990d2e48771438dd224c50424c37cbd46c000677404a34c2addc57dbb9de76c00232a6eec13451",
-      "firstSeen": "2026-12-27T22:26:06.437426646Z",
+      "firstSeen": "2026-12-27T23:36:20.224504866Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661500313Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:20.224504866Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 178.213.33.173:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.34842609763381743,
-        "count": 2.6284507321217325,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10155619125038245,
-        "count": 2.898678113311521,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03506741278293118,
-        "count": 2.9655501859435507,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0050865960742190585,
-        "count": 2.995036350823475,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011891936111807645,
-        "count": 2.9988405466895367,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -366,35 +365,35 @@
       "tcpPort": 32110,
       "keyType": 1,
       "nodeId": "b59fff0503aee12b20a015784914897f9f2fbb3ee2a456fc87990d2e48771438dd224c50424c37cbd46c000677404a34c2addc57dbb9de76c00232a6eec13451",
-      "firstSeen": "2026-12-27T22:26:06.437515998Z",
+      "firstSeen": "2026-12-27T23:36:15.314432871Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:51.109259422Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:15.314432871Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 178.213.33.73:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.3484666088594883,
-        "count": 2.6259088069139502,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10157015663036453,
-        "count": 2.897976186011375,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.035072412435266626,
-        "count": 2.9653109727233495,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.005087332503483667,
-        "count": 2.9950018515856036,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011893661178529755,
-        "count": 2.998832487096402,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -406,33 +405,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.6631098Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.6631098Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661496344Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 180.149.228.87:12327: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34840567345156126,
+        "count": 2.626268287382837,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10154915069660361,
+        "count": 2.898077756176782,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035064892260979266,
+        "count": 2.9653457739384756,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.0050862248124185945,
+        "count": 2.995006882343716,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011891066440904022,
+        "count": 2.9988336627173475,
         "reliability": 0
       }
     },
@@ -444,10 +443,48 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:20.663238956Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:20.663238956Z",
+      "lastAttempt": "2026-12-27T23:35:54.661566546Z",
+      "failCount": 3,
+      "failStreak": 3,
+      "lastError": "dial: dial tcp 180.149.228.87:32110: i/o timeout",
+      "stat2h": {
+        "weight": 0.34750004723011624,
+        "count": 2.62750710485145,
+        "reliability": 0
+      },
+      "stat8h": {
+        "weight": 0.10123713258976544,
+        "count": 2.8984554575293027,
+        "reliability": 0
+      },
+      "stat1d": {
+        "weight": 0.03495320283491979,
+        "count": 2.9654773837498603,
+        "reliability": 0
+      },
+      "stat1w": {
+        "weight": 0.005069774285522313,
+        "count": 2.995026045022183,
+        "reliability": 0
+      },
+      "stat1m": {
+        "weight": 0.0011852531768477834,
+        "count": 2.9988381449014434,
+        "reliability": 0
+      }
+    },
+    {
+      "key": "1/183.213.70.206/32110",
+      "network": 1,
+      "ip": "183.213.70.206",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-12-27T23:36:17.414500913Z",
+      "lastSuccess": "0001-01-01T00:00:00Z",
+      "lastAttempt": "2026-12-27T23:36:17.414500913Z",
       "failCount": 1,
       "failStreak": 1,
-      "lastError": "dial: dial tcp 180.149.228.87:32110: i/o timeout",
+      "lastError": "dial: dial tcp 183.213.70.206:32110: i/o timeout",
       "stat2h": {
         "weight": 0.1296752741666094,
         "count": 1,
@@ -475,79 +512,41 @@
       }
     },
     {
-      "key": "1/183.213.70.206/32110",
-      "network": 1,
-      "ip": "183.213.70.206",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-12-27T22:26:16.43758611Z",
-      "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.365827945Z",
-      "failCount": 3,
-      "failStreak": 3,
-      "lastError": "dial: dial tcp 183.213.70.206:32110: i/o timeout",
-      "stat2h": {
-        "weight": 0.3483993253776654,
-        "count": 2.6253094695936348,
-        "reliability": 0
-      },
-      "stat8h": {
-        "weight": 0.10154696244414574,
-        "count": 2.897813533265451,
-        "reliability": 0
-      },
-      "stat1d": {
-        "weight": 0.03506410886813202,
-        "count": 2.9652557742510224,
-        "reliability": 0
-      },
-      "stat1w": {
-        "weight": 0.0050861094222662655,
-        "count": 2.994993905556208,
-        "reliability": 0
-      },
-      "stat1m": {
-        "weight": 0.0011890796142588914,
-        "count": 2.9988306312133157,
-        "reliability": 0
-      }
-    },
-    {
       "key": "1/194.33.87.199/40404",
       "network": 1,
       "ip": "194.33.87.199",
       "tcpPort": 40404,
       "keyType": 1,
       "nodeId": "15b0f490a1ad3bb5e50304180bb0e0c84f179a3dda42484880e4c3ccaca565a925f387b6ca7a72c8369ff0cea62226d071f6bb68fdb45472a8afa59e9edd59e3",
-      "firstSeen": "2026-12-27T22:26:08.524824601Z",
+      "firstSeen": "2026-12-27T23:36:21.960728424Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.6619886Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:21.960728424Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 194.33.87.199:40404: i/o timeout",
       "stat2h": {
-        "weight": 0.34914181025749047,
-        "count": 2.6251877225871314,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10180301383450432,
-        "count": 2.8977501922858093,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03515578372152368,
-        "count": 2.9652317720838606,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.005099613250395543,
-        "count": 2.9949902918713844,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011922428658442887,
-        "count": 2.9988297824279155,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -557,35 +556,35 @@
       "ip": "197.91.20.125",
       "tcpPort": 32110,
       "keyType": 0,
-      "firstSeen": "2026-12-27T22:26:16.437731338Z",
+      "firstSeen": "2026-12-27T23:36:24.66608429Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661648207Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:24.66608429Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 197.91.20.125:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.3475204909361402,
-        "count": 2.6294912932078516,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10124417253653238,
-        "count": 2.899001162411296,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03495572255621852,
-        "count": 2.9656631784740615,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.005070145392571658,
-        "count": 2.9950528290281184,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011853401065861989,
-        "count": 2.9988444017512608,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -597,33 +596,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:20.369866233Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:20.369866233Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:14.664230031Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 208.102.74.162:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3493367853749135,
+        "count": 2.6225306189255746,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10187028875792063,
+        "count": 2.897008853262835,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035179873255856434,
+        "count": 2.9649785172215113,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005103161853383047,
+        "count": 2.9949537292523276,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011930741262595997,
+        "count": 2.998821239645548,
         "reliability": 0
       }
     },
@@ -635,33 +634,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.664627178Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.664627178Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.663286063Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.173.12:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3493100620039729,
+        "count": 2.626448838202031,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10186106713479788,
+        "count": 2.898090939568504,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.0351765711429478,
+        "count": 2.9653472869182926,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.00510267541824606,
+        "count": 2.9950069129544294,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011929601786716646,
+        "count": 2.9988336642338815,
         "reliability": 0
       }
     },
@@ -673,33 +672,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.664646632Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.664646632Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:08.431062544Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:11501: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3496504786999504,
+        "count": 2.622927940845705,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10197855838166975,
+        "count": 2.8971060976088814,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03521864453379279,
+        "count": 2.9650106406844174,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005108873367462047,
+        "count": 2.9949582980123646,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.001194412053472509,
+        "count": 2.99882230505841,
         "reliability": 0
       }
     },
@@ -711,33 +710,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.664499509Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.664499509Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661203525Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:14984: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3484055211819132,
+        "count": 2.626034723515882,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10154909820735651,
+        "count": 2.898013357100798,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03506487346985077,
+        "count": 2.965323835299061,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005086222044571181,
+        "count": 2.995003718885294,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.001189105995729625,
+        "count": 2.998832923696867,
         "reliability": 0
       }
     },
@@ -749,33 +748,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:00.664101855Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.664101855Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661704356Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:15237: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34930996653988944,
+        "count": 2.6262150424327437,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10186103419283879,
+        "count": 2.8980265414601565,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03517655934700984,
+        "count": 2.965325353507189,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005102673680585877,
+        "count": 2.9950037505523843,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011929597716243345,
+        "count": 2.9988329254692094,
         "reliability": 0
       }
     },
@@ -787,33 +786,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.66446568Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.66446568Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:14.66409309Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:16902: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3502132581332833,
+        "count": 2.621523570690218,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10217289698949648,
+        "count": 2.8966955576292674,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03528824487348484,
+        "count": 2.964868885507234,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005119126897364936,
+        "count": 2.9949377380043614,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011968139666752068,
+        "count": 2.9988174984122606,
         "reliability": 0
       }
     },
@@ -825,33 +824,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:01.110014817Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:01.110014817Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.662952605Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:23736: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3501729439661764,
+        "count": 2.6252235073786063,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10215897153232231,
+        "count": 2.897718083691364,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03528325728261781,
+        "count": 2.965217415618647,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005118392103824607,
+        "count": 2.9949880064283474,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011966418389498306,
+        "count": 2.9988292420535148,
         "reliability": 0
       }
     },
@@ -863,33 +862,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:00.663301362Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.663301362Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.663300348Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:24755: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.35021329166805426,
+        "count": 2.6255917539773708,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10217290857346116,
+        "count": 2.897817853870105,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03528824902245993,
+        "count": 2.965251261026074,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.00511912750861137,
+        "count": 2.99499287779503,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011968141098616333,
+        "count": 2.99883037979092,
         "reliability": 0
       }
     },
@@ -901,33 +900,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:01.397085113Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:01.397085113Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.663003492Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:28460: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3501470388717894,
+        "count": 2.6252532690317154,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10215002364815813,
+        "count": 2.897727346839147,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035280052504074844,
+        "count": 2.965220657404025,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005117919963654379,
+        "count": 2.99498847930642,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011965312386637197,
+        "count": 2.9988293526863408,
         "reliability": 0
       }
     },
@@ -939,33 +938,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:16.683025328Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:16.683025328Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.662039784Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:29633: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3478606972429247,
+        "count": 2.628561097283875,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10136134947447104,
+        "count": 2.898731393945943,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.034997664184368775,
+        "count": 2.9655701946420074,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.0050763227190930744,
+        "count": 2.9950393529599357,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011867871142190786,
+        "count": 2.9988412515369807,
         "reliability": 0
       }
     },
@@ -977,33 +976,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:00.663819949Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.663819949Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661274235Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:31137: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3493099531703782,
+        "count": 2.624995525905561,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10186102957939824,
+        "count": 2.8976904022049808,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03517655769501765,
+        "count": 2.9652108501254757,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005102673437230719,
+        "count": 2.994987240153771,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011929597146183276,
+        "count": 2.998829068464055,
         "reliability": 0
       }
     },
@@ -1015,33 +1014,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.663057625Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.663057625Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661333254Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34840566341085455,
+        "count": 2.6260345446402416,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10154914723544642,
+        "count": 2.8980133020782795,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035064891021886514,
+        "count": 2.9653238160906525,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005086224629906018,
+        "count": 2.9950037160862983,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.001189106601337348,
+        "count": 2.9988329230421114,
         "reliability": 0
       }
     },
@@ -1053,33 +1052,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:03.752053918Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:03.752053918Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:58.602968459Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:32583: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3493870788611044,
+        "count": 2.6264548906893657,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10188764465824228,
+        "count": 2.898089462855541,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03518608818212839,
+        "count": 2.965346527876571,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005104077379706896,
+        "count": 2.995006787383211,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.001193288588712588,
+        "count": 2.998833634414696,
         "reliability": 0
       }
     },
@@ -1091,33 +1090,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:01.649710059Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:01.649710059Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.663374209Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:37594: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3501242706718252,
+        "count": 2.625711789784967,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10214215950024882,
+        "count": 2.8978545778304436,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035277235894616066,
+        "count": 2.9652640672530426,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005117505011140599,
+        "count": 2.9949947430203148,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011964340347953074,
+        "count": 2.9988308160886272,
         "reliability": 0
       }
     },
@@ -1129,33 +1128,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.664739693Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.664739693Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661756606Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:37714: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34840554950102315,
+        "count": 2.627254215060466,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.1015491079693063,
+        "count": 2.898349488872764,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035064876964624556,
+        "count": 2.965438336083107,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.00508622255933542,
+        "count": 2.9950202289062875,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011891061163116807,
+        "count": 2.998836780613714,
         "reliability": 0
       }
     },
@@ -1167,33 +1166,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:00.664241241Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.664241241Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661651508Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:37854: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3493099491647483,
+        "count": 2.6262150977022367,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10186102819716862,
+        "count": 2.898026557393988,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035176557200065475,
+        "count": 2.9653253589919446,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005102673364319375,
+        "count": 2.99500375134683,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011929596975386765,
+        "count": 2.998832925654909,
         "reliability": 0
       }
     },
@@ -1205,33 +1204,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.663223127Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.663223127Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.66307449Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:38191: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.349310169775479,
+        "count": 2.626214824220546,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10186110432370532,
+        "count": 2.8980264730677336,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035176584459643986,
+        "count": 2.965325329538301,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005102677379929293,
+        "count": 2.9950037470539805,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011929606381965198,
+        "count": 2.9988329246506744,
         "reliability": 0
       }
     },
@@ -1243,33 +1242,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:11.110269909Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:11.110269909Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:05.390406667Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:41119: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3493354996775,
+        "count": 2.627085703169881,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10186984508669207,
+        "count": 2.8982652647048432,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.0351797143839047,
+        "count": 2.965406571540341,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005103138449880645,
+        "count": 2.995015455131127,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.001193068643980588,
+        "count": 2.9988356595927232,
         "reliability": 0
       }
     },
@@ -1281,33 +1280,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:20.663352242Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:20.663352242Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:08.603503081Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:43032: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.3487623023788339,
+        "count": 2.6239274833316104,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10167211038697868,
+        "count": 2.897417581939521,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03510891378803694,
+        "count": 2.9651196752794164,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005092709109308675,
+        "count": 2.99497420439555,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011906255769863765,
+        "count": 2.9988260265032896,
         "reliability": 0
       }
     },
@@ -1319,33 +1318,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.664634924Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.664634924Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.662709524Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:44163: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34931000920219935,
+        "count": 2.6262150135505866,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.1018610489143967,
+        "count": 2.8980265317659133,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03517656461854158,
+        "count": 2.9653253500637726,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.0051026744571354985,
+        "count": 2.995003750046983,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011929599535311643,
+        "count": 2.9988329253508756,
         "reliability": 0
       }
     },
@@ -1357,33 +1356,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:10.366201663Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:10.366201663Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661942038Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:55294: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34843258318183185,
+        "count": 2.6272231612942143,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10155842696078639,
+        "count": 2.898339842780813,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03506821317118501,
+        "count": 2.9654349617740334,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.0050867139680633045,
+        "count": 2.9950197367903937,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011892212275057875,
+        "count": 2.9988366654828686,
         "reliability": 0
       }
     },
@@ -1395,33 +1394,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:13.753040451Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:13.753040451Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.662723473Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:59819: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34903084023355646,
+        "count": 2.6265357792557475,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10176473108317213,
+        "count": 2.8981262531352776,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.035142076124706365,
+        "count": 2.965360240195123,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005097594033183483,
+        "count": 2.995008838899131,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011917698651330673,
+        "count": 2.9988341159034246,
         "reliability": 0
       }
     },
@@ -1433,33 +1432,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:13.296044652Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:13.296044652Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:04.663521012Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:61520: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34907222910584446,
+        "count": 2.6271690248757134,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.1017790089605115,
+        "count": 2.8982989703517563,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03514718844384931,
+        "count": 2.9654189272271414,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005098347107812971,
+        "count": 2.995017291765141,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011919462724356146,
+        "count": 2.998836090303873,
         "reliability": 0
       }
     },
@@ -1471,33 +1470,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:06.680056899Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:06.680056899Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:05.314253846Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:62296: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.349728857448893,
+        "count": 2.6264638411050507,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10200561651582148,
+        "count": 2.898077924223268,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03522833451977305,
+        "count": 2.9653414571734773,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005110300859298958,
+        "count": 2.995005984421947,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.0011947464456147497,
+        "count": 2.9988334446770053,
         "reliability": 0
       }
     },
@@ -1509,33 +1508,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:11.397766913Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:11.397766913Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:35:54.661886909Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 27.130.189.226:63402: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34833921951618074,
+        "count": 2.627353867858245,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10152624407013945,
+        "count": 2.8983796179927386,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03505669176778305,
+        "count": 2.965448815971083,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005085016921581138,
+        "count": 2.995021753658319,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.00118882369904319,
+        "count": 2.998837137221905,
         "reliability": 0
       }
     },
@@ -1547,10 +1546,48 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:00.664509535Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.664509535Z",
+      "lastAttempt": "2026-12-27T23:35:54.661012488Z",
+      "failCount": 3,
+      "failStreak": 3,
+      "lastError": "dial: dial tcp 27.130.189.226:64274: i/o timeout",
+      "stat2h": {
+        "weight": 0.34930986717201284,
+        "count": 2.626215186381946,
+        "reliability": 0
+      },
+      "stat8h": {
+        "weight": 0.10186099990379478,
+        "count": 2.8980265851636613,
+        "reliability": 0
+      },
+      "stat1d": {
+        "weight": 0.03517654706870459,
+        "count": 2.9653253687223846,
+        "reliability": 0
+      },
+      "stat1w": {
+        "weight": 0.0051026718718680504,
+        "count": 2.995003752766939,
+        "reliability": 0
+      },
+      "stat1m": {
+        "weight": 0.0011929593479316843,
+        "count": 2.9988329259871738,
+        "reliability": 0
+      }
+    },
+    {
+      "key": "1/27.96.197.48/32110",
+      "network": 1,
+      "ip": "27.96.197.48",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-12-27T23:36:18.604760651Z",
+      "lastSuccess": "0001-01-01T00:00:00Z",
+      "lastAttempt": "2026-12-27T23:36:18.604760651Z",
       "failCount": 1,
       "failStreak": 1,
-      "lastError": "dial: dial tcp 27.130.189.226:64274: i/o timeout",
+      "lastError": "dial: dial tcp 27.96.197.48:32110: i/o timeout",
       "stat2h": {
         "weight": 0.1296752741666094,
         "count": 1,
@@ -1574,44 +1611,6 @@
       "stat1m": {
         "weight": 0.00038572805693293244,
         "count": 1,
-        "reliability": 0
-      }
-    },
-    {
-      "key": "1/27.96.197.48/32110",
-      "network": 1,
-      "ip": "27.96.197.48",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-12-27T22:26:06.437596842Z",
-      "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661686976Z",
-      "failCount": 3,
-      "failStreak": 3,
-      "lastError": "dial: dial tcp 27.96.197.48:32110: i/o timeout",
-      "stat2h": {
-        "weight": 0.3484260991299036,
-        "count": 2.6290104045328637,
-        "reliability": 0
-      },
-      "stat8h": {
-        "weight": 0.10155619176611416,
-        "count": 2.898832100352327,
-        "reliability": 0
-      },
-      "stat1d": {
-        "weight": 0.03506741296756388,
-        "count": 2.9656026195394034,
-        "reliability": 0
-      },
-      "stat1w": {
-        "weight": 0.0050865961014146715,
-        "count": 2.9950439099999375,
-        "reliability": 0
-      },
-      "stat1m": {
-        "weight": 0.001189193617551258,
-        "count": 2.9988423125550994,
         "reliability": 0
       }
     },
@@ -1623,10 +1622,89 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:20.663462139Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:20.663462139Z",
+      "lastAttempt": "2026-12-27T23:35:54.661945435Z",
+      "failCount": 3,
+      "failStreak": 3,
+      "lastError": "dial: dial tcp 36.232.55.16:32110: i/o timeout",
+      "stat2h": {
+        "weight": 0.3475000613469526,
+        "count": 2.6284398235232826,
+        "reliability": 0
+      },
+      "stat8h": {
+        "weight": 0.10123713745094902,
+        "count": 2.898712482246733,
+        "reliability": 0
+      },
+      "stat1d": {
+        "weight": 0.03495320457481865,
+        "count": 2.965564932533035,
+        "reliability": 0
+      },
+      "stat1w": {
+        "weight": 0.005069774541776099,
+        "count": 2.9950386685033084,
+        "reliability": 0
+      },
+      "stat1m": {
+        "weight": 0.0011852532368738572,
+        "count": 2.9988410938723575,
+        "reliability": 0
+      }
+    },
+    {
+      "key": "1/45.231.135.93/32110",
+      "network": 1,
+      "ip": "45.231.135.93",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-12-24T04:44:46.622857558Z",
+      "lastSuccess": "2026-12-27T23:36:05.314123075Z",
+      "lastAttempt": "2026-12-27T23:36:04.663142328Z",
+      "successCount": 312,
+      "capabilities": [
+        "parallax/66",
+        "parallax-disc/1",
+        "parallax-snap/1"
+      ],
+      "stat2h": {
+        "weight": 0.9999999999999997,
+        "count": 7.4089969461972816,
+        "reliability": 0.9999999999999997
+      },
+      "stat8h": {
+        "weight": 0.9999887100614345,
+        "count": 27.93007808397184,
+        "reliability": 0.9999887100614345
+      },
+      "stat1d": {
+        "weight": 0.9775664918978153,
+        "count": 80.82639707256592,
+        "reliability": 0.9775664918978153
+      },
+      "stat1w": {
+        "weight": 0.4186818474214791,
+        "count": 241.00968769999403,
+        "reliability": 0.4186818474214791
+      },
+      "stat1m": {
+        "weight": 0.11889045402743728,
+        "count": 293.1181101093907,
+        "reliability": 0.11889045402743728
+      }
+    },
+    {
+      "key": "1/45.231.181.220/32110",
+      "network": 1,
+      "ip": "45.231.181.220",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-12-27T23:36:16.03089162Z",
+      "lastSuccess": "0001-01-01T00:00:00Z",
+      "lastAttempt": "2026-12-27T23:36:16.03089162Z",
       "failCount": 1,
       "failStreak": 1,
-      "lastError": "dial: dial tcp 36.232.55.16:32110: i/o timeout",
+      "lastError": "dial: dial tcp 45.231.181.220:32110: i/o timeout",
       "stat2h": {
         "weight": 0.1296752741666094,
         "count": 1,
@@ -1654,120 +1732,41 @@
       }
     },
     {
-      "key": "1/45.231.135.93/32110",
-      "network": 1,
-      "ip": "45.231.135.93",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-12-24T04:44:46.622857558Z",
-      "lastSuccess": "2026-12-27T23:00:56.67727195Z",
-      "lastAttempt": "2026-12-27T23:00:50.661254968Z",
-      "successCount": 310,
-      "capabilities": [
-        "parallax/66",
-        "parallax-disc/1",
-        "parallax-snap/1"
-      ],
-      "stat2h": {
-        "weight": 0.9999999999999997,
-        "count": 7.417748474009156,
-        "reliability": 0.9999999999999997
-      },
-      "stat8h": {
-        "weight": 0.9999878501748352,
-        "count": 27.93928692133494,
-        "reliability": 0.9999878501748352
-      },
-      "stat1d": {
-        "weight": 0.9770108272986167,
-        "count": 80.78987552588647,
-        "reliability": 0.9770108272986167
-      },
-      "stat1w": {
-        "weight": 0.4166463680532128,
-        "count": 239.84812292628683,
-        "reliability": 0.4166463680532128
-      },
-      "stat1m": {
-        "weight": 0.11817153927688943,
-        "count": 291.35599897278223,
-        "reliability": 0.11817153927688943
-      }
-    },
-    {
-      "key": "1/45.231.181.220/32110",
-      "network": 1,
-      "ip": "45.231.181.220",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-12-27T22:26:13.319573814Z",
-      "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:53.295449981Z",
-      "failCount": 3,
-      "failStreak": 3,
-      "lastError": "dial: dial tcp 45.231.181.220:32110: i/o timeout",
-      "stat2h": {
-        "weight": 0.34804153772063395,
-        "count": 2.626130941510523,
-        "reliability": 0
-      },
-      "stat8h": {
-        "weight": 0.1014236548531456,
-        "count": 2.89805442075286,
-        "reliability": 0
-      },
-      "stat1d": {
-        "weight": 0.03501996689210689,
-        "count": 2.9653390070920174,
-        "reliability": 0
-      },
-      "stat1w": {
-        "weight": 0.005079607642568265,
-        "count": 2.9950059810802103,
-        "reliability": 0
-      },
-      "stat1m": {
-        "weight": 0.0011875565938077462,
-        "count": 2.998833454409498,
-        "reliability": 0
-      }
-    },
-    {
       "key": "1/45.236.49.58/32110",
       "network": 1,
       "ip": "45.236.49.58",
       "tcpPort": 32110,
       "keyType": 1,
-      "nodeId": "20db7e09ae90ad3b547b97ac2605669125f920427b5a9ba9cf51adf85afe3045eefc7c1eafe49143d55beb0f9a58514dd49b14b4e45a10a82f94b17225cce19d",
-      "firstSeen": "2026-12-27T22:26:07.262131092Z",
+      "nodeId": "0802d42a815d31467b1db9e3edf24d0cd1a4e23d68bbfd0104f90fa696dca2987f53c1936ff0c0100ea6717220dd5c6f4e0a4ee3a82d64170ad9feccb68e483e",
+      "firstSeen": "2026-12-27T23:36:15.391521402Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661156574Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:15.391521402Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 45.236.49.58:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.3483514294922702,
-        "count": 2.6273153954670923,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10153045270923788,
-        "count": 2.898368526865281,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03505819843559944,
-        "count": 2.965444998217337,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.005085238845408825,
-        "count": 2.99502120067433,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011888756840587483,
-        "count": 2.998837007963935,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -1778,35 +1777,35 @@
       "tcpPort": 32110,
       "keyType": 1,
       "nodeId": "0487551be4f670101d87440aab3027e604915ec9c3232353046397a5d3f027ac28376ddb8a279fed14ab1226a34f81d5def56139f12ea3c032ea3c6591775d99",
-      "firstSeen": "2026-12-27T22:26:10.03704619Z",
+      "firstSeen": "2026-12-27T23:36:21.771966456Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:51.451468473Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:21.771966456Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 46.13.67.249:32110: connect: connection refused",
       "stat2h": {
-        "weight": 0.3481717847523085,
-        "count": 2.6262058935135846,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10146853718749345,
-        "count": 2.8980699047996525,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.035036033520848636,
-        "count": 2.9653438602718647,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.005081974106134713,
-        "count": 2.9950066543288405,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.001188110929210333,
-        "count": 2.998833610890272,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -1817,35 +1816,35 @@
       "tcpPort": 32009,
       "keyType": 1,
       "nodeId": "8bd428c12562469202159e8459c30f46e01f53bf7dcd6cbab8515dddc678b4598ac7086b9f0d351c8f3c6ecc22945488922a47597b0780678913f2d69c586bee",
-      "firstSeen": "2026-12-27T22:26:06.437381724Z",
+      "firstSeen": "2026-12-27T23:36:24.665857628Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661297248Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:24.665857628Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "v2 handshake: bip324handshake: read peer pub: EOF",
       "stat2h": {
-        "weight": 0.34842608332688335,
-        "count": 2.627427179091107,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10155618631848741,
-        "count": 2.898396305492449,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03506741101730559,
-        "count": 2.96545421417899,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.005086595814149903,
-        "count": 2.995022514007491,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011891935502602064,
-        "count": 2.9988373143060714,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -1858,10 +1857,91 @@
       "nodeId": "d09c3c0af7fad4d477e1410ee8e668cb85b9821064fc042b942e66f82cedb3ed6948d4262b4f0b60cf2aece1f17bac37da4aff7a48ecf7e08a91175d54c5cf44",
       "firstSeen": "2026-12-27T23:01:00.663181725Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.663181725Z",
+      "lastAttempt": "2026-12-27T23:36:04.662887392Z",
+      "failCount": 3,
+      "failStreak": 3,
+      "lastError": "dial: dial tcp 47.203.238.73:32110: i/o timeout",
+      "stat2h": {
+        "weight": 0.3502132651965555,
+        "count": 2.6251771719882995,
+        "reliability": 0
+      },
+      "stat8h": {
+        "weight": 0.10217289942937277,
+        "count": 2.897703661918443,
+        "reliability": 0
+      },
+      "stat1d": {
+        "weight": 0.03528824574736403,
+        "count": 2.9652123684772747,
+        "reliability": 0
+      },
+      "stat1w": {
+        "weight": 0.005119127026108873,
+        "count": 2.9949872702027713,
+        "reliability": 0
+      },
+      "stat1m": {
+        "weight": 0.0011968139968338274,
+        "count": 2.998829069808843,
+        "reliability": 0
+      }
+    },
+    {
+      "key": "1/5.181.190.3/32110",
+      "network": 1,
+      "ip": "5.181.190.3",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-10-14T21:00:46.802094279Z",
+      "lastSuccess": "2026-12-27T23:35:58.6026958Z",
+      "lastAttempt": "2026-12-27T23:35:54.661798254Z",
+      "successCount": 6079,
+      "failCount": 7,
+      "capabilities": [
+        "parallax/66",
+        "parallax-disc/1",
+        "parallax-snap/1"
+      ],
+      "stat2h": {
+        "weight": 0.9999999999999998,
+        "count": 7.413675310964816,
+        "reliability": 0.9999999999999997
+      },
+      "stat8h": {
+        "weight": 0.9999999999999988,
+        "count": 27.939060266503486,
+        "reliability": 0.9999999999999987
+      },
+      "stat1d": {
+        "weight": 0.9999999999999962,
+        "count": 82.68704250360601,
+        "reliability": 0.9999999714717352
+      },
+      "stat1w": {
+        "weight": 0.9999747950962798,
+        "count": 575.3705699571856,
+        "reliability": 0.9997092880831395
+      },
+      "stat1m": {
+        "weight": 0.9154695508374152,
+        "count": 2255.538833156711,
+        "reliability": 0.9147425414664704
+      }
+    },
+    {
+      "key": "1/51.222.240.201/32110",
+      "network": 1,
+      "ip": "51.222.240.201",
+      "tcpPort": 32110,
+      "keyType": 1,
+      "nodeId": "d8ea9bfc314921a588c290ef446a785558808a94dc04060f4ca243157cd3fe7b6be4a37f7a88c8fd30f338110a5f06f7b6fd07c8b999926c676ff918ce096525",
+      "firstSeen": "2026-12-27T23:36:14.664577069Z",
+      "lastSuccess": "0001-01-01T00:00:00Z",
+      "lastAttempt": "2026-12-27T23:36:14.664577069Z",
       "failCount": 1,
       "failStreak": 1,
-      "lastError": "dial: dial tcp 47.203.238.73:32110: i/o timeout",
+      "lastError": "dial: dial tcp 51.222.240.201:32110: i/o timeout",
       "stat2h": {
         "weight": 0.1296752741666094,
         "count": 1,
@@ -1889,96 +1969,15 @@
       }
     },
     {
-      "key": "1/5.181.190.3/32110",
-      "network": 1,
-      "ip": "5.181.190.3",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-10-14T21:00:46.802094279Z",
-      "lastSuccess": "2026-12-27T23:00:56.740681515Z",
-      "lastAttempt": "2026-12-27T23:00:56.006470047Z",
-      "successCount": 6077,
-      "failCount": 7,
-      "capabilities": [
-        "parallax/66",
-        "parallax-disc/1",
-        "parallax-snap/1"
-      ],
-      "stat2h": {
-        "weight": 0.9999999999999998,
-        "count": 7.408216186907255,
-        "reliability": 0.9999999999999997
-      },
-      "stat8h": {
-        "weight": 0.9999999999999988,
-        "count": 27.9340641257923,
-        "reliability": 0.9999999999999987
-      },
-      "stat1d": {
-        "weight": 0.9999999999999962,
-        "count": 82.6819205833251,
-        "reliability": 0.9999999707702995
-      },
-      "stat1w": {
-        "weight": 0.9999747074833715,
-        "count": 575.3651664322406,
-        "reliability": 0.9997082775608693
-      },
-      "stat1m": {
-        "weight": 0.9154010816574613,
-        "count": 2255.3645465343957,
-        "reliability": 0.9146734834130874
-      }
-    },
-    {
-      "key": "1/51.222.240.201/32110",
-      "network": 1,
-      "ip": "51.222.240.201",
-      "tcpPort": 32110,
-      "keyType": 1,
-      "nodeId": "d8ea9bfc314921a588c290ef446a785558808a94dc04060f4ca243157cd3fe7b6be4a37f7a88c8fd30f338110a5f06f7b6fd07c8b999926c676ff918ce096525",
-      "firstSeen": "2026-12-27T22:26:08.313460021Z",
-      "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:56.677429805Z",
-      "failCount": 3,
-      "failStreak": 3,
-      "lastError": "dial: dial tcp 51.222.240.201:32110: i/o timeout",
-      "stat2h": {
-        "weight": 0.3488006355409159,
-        "count": 2.6248469031993156,
-        "reliability": 0
-      },
-      "stat8h": {
-        "weight": 0.10168533002585109,
-        "count": 2.8976698733061093,
-        "reliability": 0
-      },
-      "stat1d": {
-        "weight": 0.03511364686839963,
-        "count": 2.9652055220572677,
-        "reliability": 0
-      },
-      "stat1w": {
-        "weight": 0.005093406299182271,
-        "count": 2.9949865767750032,
-        "reliability": 0
-      },
-      "stat1m": {
-        "weight": 0.0011907888926985224,
-        "count": 2.9988289166428888,
-        "reliability": 0
-      }
-    },
-    {
       "key": "1/54.94.191.104/32110",
       "network": 1,
       "ip": "54.94.191.104",
       "tcpPort": 32110,
       "keyType": 0,
       "firstSeen": "2026-10-12T23:59:30.337177632Z",
-      "lastSuccess": "2026-12-27T23:00:51.109120077Z",
-      "lastAttempt": "2026-12-27T23:00:50.661458771Z",
-      "successCount": 6237,
+      "lastSuccess": "2026-12-27T23:36:20.224374448Z",
+      "lastAttempt": "2026-12-27T23:36:14.664198451Z",
+      "successCount": 6239,
       "failCount": 1,
       "capabilities": [
         "parallax/66",
@@ -1987,28 +1986,28 @@
       ],
       "stat2h": {
         "weight": 0.9999999999999998,
-        "count": 7.417205320903071,
+        "count": 7.397262464571114,
         "reliability": 0.9999999999999997
       },
       "stat8h": {
         "weight": 0.9999999999999988,
-        "count": 27.93929267909818,
+        "count": 27.92006156182604,
         "reliability": 0.9999999999999987
       },
       "stat1d": {
         "weight": 0.9999999999999961,
-        "count": 82.68610082406023,
-        "reliability": 0.9999998632924728
+        "count": 82.66710668739157,
+        "reliability": 0.9999998666122312
       },
       "stat1w": {
-        "weight": 0.9999806530684386,
-        "count": 575.3732135163294,
-        "reliability": 0.9996778517740595
+        "weight": 0.9999807208939392,
+        "count": 575.3545095453347,
+        "reliability": 0.9996789811451224
       },
       "stat1m": {
-        "weight": 0.9205288515872333,
-        "count": 2268.001053626834,
-        "reliability": 0.9202864235637425
+        "weight": 0.9205939471875021,
+        "count": 2268.1429405265953,
+        "reliability": 0.9203517177391926
       }
     },
     {
@@ -2017,35 +2016,35 @@
       "ip": "66.234.146.25",
       "tcpPort": 54904,
       "keyType": 0,
-      "firstSeen": "2026-12-27T22:26:16.437546841Z",
+      "firstSeen": "2026-12-27T23:36:14.664643505Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661335803Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:14.664643505Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 66.234.146.25:54904: i/o timeout",
       "stat2h": {
-        "weight": 0.3475204793485572,
-        "count": 2.6286634184628186,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10124416854621253,
-        "count": 2.898773248376462,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03495572112800874,
-        "count": 2.9655855620816656,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.005070145182223355,
-        "count": 2.9950416387035066,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.0011853400573131987,
-        "count": 2.9988417876105844,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     },
@@ -2058,10 +2057,217 @@
       "nodeId": "7fcacf55ab8ffb8bd7bc722ba2336b6a4b304a2fc76fa65aadab4e17d196261793287f2cac80d10a25a351f06a038e73cca1170b2007af076bf82eb33e85d2f3",
       "firstSeen": "2026-12-27T23:01:00.662672Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.662672Z",
+      "lastAttempt": "2026-12-27T23:36:04.663165754Z",
+      "failCount": 3,
+      "failStreak": 3,
+      "lastError": "dial: dial tcp 69.62.94.166:32110: i/o timeout",
+      "stat2h": {
+        "weight": 0.3502133363124608,
+        "count": 2.625322169456243,
+        "reliability": 0
+      },
+      "stat8h": {
+        "weight": 0.10217292399504418,
+        "count": 2.8977436018927607,
+        "reliability": 0
+      },
+      "stat1d": {
+        "weight": 0.03528825454593714,
+        "count": 2.9652259717427314,
+        "reliability": 0
+      },
+      "stat1w": {
+        "weight": 0.005119128322355791,
+        "count": 2.9949892315525943,
+        "reliability": 0
+      },
+      "stat1m": {
+        "weight": 0.001196814300483905,
+        "count": 2.998829527997383,
+        "reliability": 0
+      }
+    },
+    {
+      "key": "1/72.61.137.32/32110",
+      "network": 1,
+      "ip": "72.61.137.32",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-06-04T00:38:04.546397143Z",
+      "lastSuccess": "2026-12-27T23:36:16.748772068Z",
+      "lastAttempt": "2026-12-27T23:36:14.664047258Z",
+      "successCount": 16869,
+      "failCount": 548,
+      "capabilities": [
+        "parallax/66",
+        "parallax-disc/1",
+        "parallax-snap/1"
+      ],
+      "stat2h": {
+        "weight": 0.9999999999999998,
+        "count": 7.397550947119481,
+        "reliability": 0.9999999999999998
+      },
+      "stat8h": {
+        "weight": 0.9999999999999989,
+        "count": 27.920474516729143,
+        "reliability": 0.9999999999999988
+      },
+      "stat1d": {
+        "weight": 0.9999999999999962,
+        "count": 82.66805615154537,
+        "reliability": 0.999999999999996
+      },
+      "stat1w": {
+        "weight": 0.9999999960073077,
+        "count": 575.3661585726264,
+        "reliability": 0.9999782445735325
+      },
+      "stat1m": {
+        "weight": 0.9890277584272361,
+        "count": 2436.794545790979,
+        "reliability": 0.9880860586495505
+      }
+    },
+    {
+      "key": "1/72.61.186.233/32110",
+      "network": 1,
+      "ip": "72.61.186.233",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-06-04T00:38:02.867203089Z",
+      "lastSuccess": "2026-12-27T23:36:05.390268052Z",
+      "lastAttempt": "2026-12-27T23:36:04.663390914Z",
+      "successCount": 16896,
+      "failCount": 521,
+      "capabilities": [
+        "parallax/66",
+        "parallax-disc/1",
+        "parallax-snap/1"
+      ],
+      "stat2h": {
+        "weight": 0.9999999999999998,
+        "count": 7.409004587824611,
+        "reliability": 0.9999999999999997
+      },
+      "stat8h": {
+        "weight": 0.9999999999999989,
+        "count": 27.930294520096492,
+        "reliability": 0.9999999999999987
+      },
+      "stat1d": {
+        "weight": 0.9999999999999962,
+        "count": 82.67742667809671,
+        "reliability": 0.9999999999059965
+      },
+      "stat1w": {
+        "weight": 0.9999999960072402,
+        "count": 575.3755951218737,
+        "reliability": 0.9998664051880592
+      },
+      "stat1m": {
+        "weight": 0.9890277152559093,
+        "count": 2436.803983919945,
+        "reliability": 0.9886549403365202
+      }
+    },
+    {
+      "key": "1/82.223.30.93/32110",
+      "network": 1,
+      "ip": "82.223.30.93",
+      "tcpPort": 32110,
+      "keyType": 0,
+      "firstSeen": "2026-10-13T07:35:53.21549623Z",
+      "lastSuccess": "2026-12-27T23:36:08.430940676Z",
+      "lastAttempt": "2026-12-27T23:36:04.663248419Z",
+      "successCount": 6210,
+      "failCount": 4,
+      "capabilities": [
+        "parallax/66",
+        "parallax-disc/1",
+        "parallax-snap/1"
+      ],
+      "stat2h": {
+        "weight": 0.9999999999999998,
+        "count": 7.408057603607805,
+        "reliability": 0.9999999999999997
+      },
+      "stat8h": {
+        "weight": 0.9999999999999988,
+        "count": 27.930262193853093,
+        "reliability": 0.9999999916879183
+      },
+      "stat1d": {
+        "weight": 0.9999999999999962,
+        "count": 82.67748931820365,
+        "reliability": 0.999881408719273
+      },
+      "stat1w": {
+        "weight": 0.9999798276192127,
+        "count": 575.3639179420097,
+        "reliability": 0.9981505213512784
+      },
+      "stat1m": {
+        "weight": 0.9197503149262034,
+        "count": 2266.075960580809,
+        "reliability": 0.9187971714722426
+      }
+    },
+    {
+      "key": "1/89.232.109.242/31303",
+      "network": 1,
+      "ip": "89.232.109.242",
+      "tcpPort": 31303,
+      "keyType": 0,
+      "firstSeen": "2026-10-14T11:04:35.289711617Z",
+      "lastSuccess": "2026-12-27T23:36:16.030759569Z",
+      "lastAttempt": "2026-12-27T23:36:14.66441685Z",
+      "successCount": 5955,
+      "failCount": 165,
+      "capabilities": [
+        "parallax/66",
+        "parallax-disc/1",
+        "parallax-snap/1"
+      ],
+      "stat2h": {
+        "weight": 0.9999999999999998,
+        "count": 7.398468516013331,
+        "reliability": 0.9999999999999998
+      },
+      "stat8h": {
+        "weight": 0.9999999999999988,
+        "count": 27.92112260052467,
+        "reliability": 0.9999999999999988
+      },
+      "stat1d": {
+        "weight": 0.9999999999999962,
+        "count": 82.6682236800372,
+        "reliability": 0.999999999999996
+      },
+      "stat1w": {
+        "weight": 0.9999762434216485,
+        "count": 575.3524548016234,
+        "reliability": 0.9998480025825272
+      },
+      "stat1m": {
+        "weight": 0.9166287638402846,
+        "count": 2258.3764599456717,
+        "reliability": 0.9061211877144689
+      }
+    },
+    {
+      "key": "1/90.201.17.21/32110",
+      "network": 1,
+      "ip": "90.201.17.21",
+      "tcpPort": 32110,
+      "keyType": 1,
+      "nodeId": "287e1c00be78501f03cdf250c5e056b97090263541fac0b84660edd9b6257812900f03ef0987493906eaaeeecabe3d6c0ec192c071923ff89f6ba0e0626914f5",
+      "firstSeen": "2026-12-27T23:36:24.666023803Z",
+      "lastSuccess": "0001-01-01T00:00:00Z",
+      "lastAttempt": "2026-12-27T23:36:24.666023803Z",
       "failCount": 1,
       "failStreak": 1,
-      "lastError": "dial: dial tcp 69.62.94.166:32110: i/o timeout",
+      "lastError": "dial: dial tcp 90.201.17.21:32110: i/o timeout",
       "stat2h": {
         "weight": 0.1296752741666094,
         "count": 1,
@@ -2085,213 +2291,6 @@
       "stat1m": {
         "weight": 0.00038572805693293244,
         "count": 1,
-        "reliability": 0
-      }
-    },
-    {
-      "key": "1/72.61.137.32/32110",
-      "network": 1,
-      "ip": "72.61.137.32",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-06-04T00:38:04.546397143Z",
-      "lastSuccess": "2026-12-27T23:00:58.966176457Z",
-      "lastAttempt": "2026-12-27T23:00:56.740877351Z",
-      "successCount": 16867,
-      "failCount": 548,
-      "capabilities": [
-        "parallax/66",
-        "parallax-disc/1",
-        "parallax-snap/1"
-      ],
-      "stat2h": {
-        "weight": 0.9999999999999998,
-        "count": 7.411332110499097,
-        "reliability": 0.9999999999999998
-      },
-      "stat8h": {
-        "weight": 0.9999999999999989,
-        "count": 27.93383988687599,
-        "reliability": 0.9999999999999988
-      },
-      "stat1d": {
-        "weight": 0.9999999999999962,
-        "count": 82.68125581340334,
-        "reliability": 0.999999999999996
-      },
-      "stat1w": {
-        "weight": 0.9999999959933014,
-        "count": 575.3791196713258,
-        "reliability": 0.9999781682555887
-      },
-      "stat1m": {
-        "weight": 0.989018789344955,
-        "count": 2436.785200811726,
-        "reliability": 0.9880763197899423
-      }
-    },
-    {
-      "key": "1/72.61.186.233/32110",
-      "network": 1,
-      "ip": "72.61.186.233",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-06-04T00:38:02.867203089Z",
-      "lastSuccess": "2026-12-27T23:00:51.654415794Z",
-      "lastAttempt": "2026-12-27T23:00:50.661536956Z",
-      "successCount": 16894,
-      "failCount": 521,
-      "capabilities": [
-        "parallax/66",
-        "parallax-disc/1",
-        "parallax-snap/1"
-      ],
-      "stat2h": {
-        "weight": 0.9999999999999998,
-        "count": 7.41688287422713,
-        "reliability": 0.9999999999999997
-      },
-      "stat8h": {
-        "weight": 0.9999999999999989,
-        "count": 27.939326273582562,
-        "reliability": 0.9999999999999987
-      },
-      "stat1d": {
-        "weight": 0.9999999999999962,
-        "count": 82.68669123033837,
-        "reliability": 0.9999999999036681
-      },
-      "stat1w": {
-        "weight": 0.9999999959932595,
-        "count": 575.3848001458891,
-        "reliability": 0.9998659374072444
-      },
-      "stat1m": {
-        "weight": 0.9890187627513529,
-        "count": 2436.790946499957,
-        "reliability": 0.9886456836775199
-      }
-    },
-    {
-      "key": "1/82.223.30.93/32110",
-      "network": 1,
-      "ip": "82.223.30.93",
-      "tcpPort": 32110,
-      "keyType": 0,
-      "firstSeen": "2026-10-13T07:35:53.21549623Z",
-      "lastSuccess": "2026-12-27T23:01:01.396963269Z",
-      "lastAttempt": "2026-12-27T23:01:00.661530754Z",
-      "successCount": 6208,
-      "failCount": 4,
-      "capabilities": [
-        "parallax/66",
-        "parallax-disc/1",
-        "parallax-snap/1"
-      ],
-      "stat2h": {
-        "weight": 0.9999999999999998,
-        "count": 7.405956298217794,
-        "reliability": 0.9999999999999997
-      },
-      "stat8h": {
-        "weight": 0.9999999999999988,
-        "count": 27.92973257925874,
-        "reliability": 0.9999999910579427
-      },
-      "stat1d": {
-        "weight": 0.9999999999999962,
-        "count": 82.677231255446,
-        "reliability": 0.9998784853493161
-      },
-      "stat1w": {
-        "weight": 0.9999797573205433,
-        "count": 575.3635750276146,
-        "reliability": 0.9981440761086806
-      },
-      "stat1m": {
-        "weight": 0.9196851474793774,
-        "count": 2265.914882193129,
-        "reliability": 0.9187312300170788
-      }
-    },
-    {
-      "key": "1/89.232.109.242/31303",
-      "network": 1,
-      "ip": "89.232.109.242",
-      "tcpPort": 31303,
-      "keyType": 0,
-      "firstSeen": "2026-10-14T11:04:35.289711617Z",
-      "lastSuccess": "2026-12-27T23:00:53.751683896Z",
-      "lastAttempt": "2026-12-27T23:00:50.661377099Z",
-      "successCount": 5953,
-      "failCount": 165,
-      "capabilities": [
-        "parallax/66",
-        "parallax-disc/1",
-        "parallax-snap/1"
-      ],
-      "stat2h": {
-        "weight": 0.9999999999999998,
-        "count": 7.418825544607129,
-        "reliability": 0.9999999999999998
-      },
-      "stat8h": {
-        "weight": 0.9999999999999988,
-        "count": 27.940435226038698,
-        "reliability": 0.9999999999999988
-      },
-      "stat1d": {
-        "weight": 0.9999999999999962,
-        "count": 82.68724590609939,
-        "reliability": 0.999999999999996
-      },
-      "stat1w": {
-        "weight": 0.9999761598440158,
-        "count": 575.371151829678,
-        "reliability": 0.9998474678428799
-      },
-      "stat1m": {
-        "weight": 0.916560417647044,
-        "count": 2258.226566928898,
-        "reliability": 0.9060442276051888
-      }
-    },
-    {
-      "key": "1/90.201.17.21/32110",
-      "network": 1,
-      "ip": "90.201.17.21",
-      "tcpPort": 32110,
-      "keyType": 1,
-      "nodeId": "287e1c00be78501f03cdf250c5e056b97090263541fac0b84660edd9b6257812900f03ef0987493906eaaeeecabe3d6c0ec192c071923ff89f6ba0e0626914f5",
-      "firstSeen": "2026-12-27T22:26:12.446905349Z",
-      "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.66172284Z",
-      "failCount": 3,
-      "failStreak": 3,
-      "lastError": "dial: dial tcp 90.201.17.21:32110: i/o timeout",
-      "stat2h": {
-        "weight": 0.3478820547310646,
-        "count": 2.6302987894292666,
-        "reliability": 0
-      },
-      "stat8h": {
-        "weight": 0.10136870714328246,
-        "count": 2.8992086075883403,
-        "reliability": 0
-      },
-      "stat1d": {
-        "weight": 0.03500029786698145,
-        "count": 2.9657326166117897,
-        "reliability": 0
-      },
-      "stat1w": {
-        "weight": 0.00507671062581576,
-        "count": 2.995062764235713,
-        "reliability": 0
-      },
-      "stat1m": {
-        "weight": 0.0011868779796454175,
-        "count": 2.998846720404001,
         "reliability": 0
       }
     },
@@ -2303,33 +2302,33 @@
       "keyType": 0,
       "firstSeen": "2026-12-27T23:01:11.650122805Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:11.650122805Z",
-      "failCount": 1,
-      "failStreak": 1,
+      "lastAttempt": "2026-12-27T23:36:07.414249133Z",
+      "failCount": 3,
+      "failStreak": 3,
       "lastError": "dial: dial tcp 95.179.126.249:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.1296752741666094,
-        "count": 1,
+        "weight": 0.34946959409489553,
+        "count": 2.626916732756596,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.034126322758950334,
-        "count": 1,
+        "weight": 0.10191612221894152,
+        "count": 2.898213251816276,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.011507352141687077,
-        "count": 1,
+        "weight": 0.03519628580643062,
+        "count": 2.96538841073239,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0016520729759895714,
-        "count": 1,
+        "weight": 0.005105579611776469,
+        "count": 2.9950128085948924,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.00038572805693293244,
-        "count": 1,
+        "weight": 0.001193640487577978,
+        "count": 2.998835040495268,
         "reliability": 0
       }
     },
@@ -2342,10 +2341,49 @@
       "nodeId": "143bfda9c5564f9740685ac9c936c3012f98cf5f64147545d8ad77755e5a50ad7123a67274c020b62e99613f9a34235d4594b6d9be703d2479c8affc19530b19",
       "firstSeen": "2026-12-27T23:01:00.6625223Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:01:00.6625223Z",
+      "lastAttempt": "2026-12-27T23:35:54.661388768Z",
+      "failCount": 3,
+      "failStreak": 3,
+      "lastError": "dial: dial tcp 95.71.27.149:32110: i/o timeout",
+      "stat2h": {
+        "weight": 0.34931008077077413,
+        "count": 2.6251405434989254,
+        "reliability": 0
+      },
+      "stat8h": {
+        "weight": 0.10186107361069154,
+        "count": 2.8977303871253306,
+        "reliability": 0
+      },
+      "stat1d": {
+        "weight": 0.03517657346185178,
+        "count": 2.9652244716708167,
+        "reliability": 0
+      },
+      "stat1w": {
+        "weight": 0.005102675759843945,
+        "count": 2.9949892043226694,
+        "reliability": 0
+      },
+      "stat1m": {
+        "weight": 0.0011929602586909908,
+        "count": 2.99882952731663,
+        "reliability": 0
+      }
+    },
+    {
+      "key": "1/95.71.51.176/32110",
+      "network": 1,
+      "ip": "95.71.51.176",
+      "tcpPort": 32110,
+      "keyType": 1,
+      "nodeId": "143bfda9c5564f9740685ac9c936c3012f98cf5f64147545d8ad77755e5a50ad7123a67274c020b62e99613f9a34235d4594b6d9be703d2479c8affc19530b19",
+      "firstSeen": "2026-12-27T23:36:14.664504496Z",
+      "lastSuccess": "0001-01-01T00:00:00Z",
+      "lastAttempt": "2026-12-27T23:36:14.664504496Z",
       "failCount": 1,
       "failStreak": 1,
-      "lastError": "dial: dial tcp 95.71.27.149:32110: i/o timeout",
+      "lastError": "dial: dial tcp 95.71.51.176:32110: i/o timeout",
       "stat2h": {
         "weight": 0.1296752741666094,
         "count": 1,
@@ -2373,80 +2411,41 @@
       }
     },
     {
-      "key": "1/95.71.51.176/32110",
-      "network": 1,
-      "ip": "95.71.51.176",
-      "tcpPort": 32110,
-      "keyType": 1,
-      "nodeId": "143bfda9c5564f9740685ac9c936c3012f98cf5f64147545d8ad77755e5a50ad7123a67274c020b62e99613f9a34235d4594b6d9be703d2479c8affc19530b19",
-      "firstSeen": "2026-12-27T22:26:10.225197256Z",
-      "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.660984663Z",
-      "failCount": 3,
-      "failStreak": 3,
-      "lastError": "dial: dial tcp 95.71.51.176:32110: i/o timeout",
-      "stat2h": {
-        "weight": 0.34808318125968174,
-        "count": 2.6300678002787703,
-        "reliability": 0
-      },
-      "stat8h": {
-        "weight": 0.10143800423183758,
-        "count": 2.8991368908219175,
-        "reliability": 0
-      },
-      "stat1d": {
-        "weight": 0.035025103512832195,
-        "count": 2.9657075319774036,
-        "reliability": 0
-      },
-      "stat1w": {
-        "weight": 0.005080364214901382,
-        "count": 2.995059106010737,
-        "reliability": 0
-      },
-      "stat1m": {
-        "weight": 0.0011877338179893872,
-        "count": 2.998845864564811,
-        "reliability": 0
-      }
-    },
-    {
       "key": "1/95.71.6.57/32110",
       "network": 1,
       "ip": "95.71.6.57",
       "tcpPort": 32110,
       "keyType": 1,
       "nodeId": "143bfda9c5564f9740685ac9c936c3012f98cf5f64147545d8ad77755e5a50ad7123a67274c020b62e99613f9a34235d4594b6d9be703d2479c8affc19530b19",
-      "firstSeen": "2026-12-27T22:26:09.746449072Z",
+      "firstSeen": "2026-12-27T23:36:14.664490662Z",
       "lastSuccess": "0001-01-01T00:00:00Z",
-      "lastAttempt": "2026-12-27T23:00:50.661419338Z",
-      "failCount": 3,
-      "failStreak": 3,
+      "lastAttempt": "2026-12-27T23:36:14.664490662Z",
+      "failCount": 1,
+      "failStreak": 1,
       "lastError": "dial: dial tcp 95.71.6.57:32110: i/o timeout",
       "stat2h": {
-        "weight": 0.34812656694843136,
-        "count": 2.6281326911716345,
+        "weight": 0.1296752741666094,
+        "count": 1,
         "reliability": 0
       },
       "stat8h": {
-        "weight": 0.10145295464533922,
-        "count": 2.8986027060574733,
+        "weight": 0.034126322758950334,
+        "count": 1,
         "reliability": 0
       },
       "stat1d": {
-        "weight": 0.03503045534305327,
-        "count": 2.9655254950027654,
+        "weight": 0.011507352141687077,
+        "count": 1,
         "reliability": 0
       },
       "stat1w": {
-        "weight": 0.0050811524890908575,
-        "count": 2.9950328533058714,
+        "weight": 0.0016520729759895714,
+        "count": 1,
         "reliability": 0
       },
       "stat1m": {
-        "weight": 0.001187918468319606,
-        "count": 2.9988397315156385,
+        "weight": 0.00038572805693293244,
+        "count": 1,
         "reliability": 0
       }
     }
